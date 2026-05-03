@@ -1,0 +1,49 @@
+{
+  "scenarioId": "acme-growth-partner",
+  "title": "Acme partner growth story",
+  "persona": "acme-partner",
+  "narrative": "Acme is growing above prior period, led by Beauty and supported by healthy promotion performance and improving digital mix.",
+  "scope": {
+    "tenantId": "tenant-acme",
+    "brandScope": [
+      "Acme"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's",
+      "Men's",
+      "Home",
+      "Shoes"
+    ]
+  },
+  "surfaceCoverage": [
+    "home",
+    "partner_dashboard",
+    "promotions",
+    "assortment_supply",
+    "customers",
+    "reports",
+    "assistant"
+  ],
+  "keySignals": [
+    "Net sales up 9.4% versus prior period.",
+    "Beauty remains the strongest category.",
+    "Friends & Family is the leading promotion by incremental sales and ROI."
+  ],
+  "canonicalRefs": {
+    "brands": [
+      "brand-acme"
+    ],
+    "promotions": [
+      "promo-friends-family",
+      "promo-buy-more-save-more",
+      "promo-spring-style"
+    ],
+    "skus": [
+      "ACM-001",
+      "ACM-002",
+      "ACM-015",
+      "ACM-041"
+    ]
+  }
+}

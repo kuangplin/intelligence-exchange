@@ -1,0 +1,27 @@
+{
+  "name": "intelligence-exchange",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "check": "npm run typecheck --workspaces --if-present && npm run test",
+    "dev:api": "npm run dev --workspace @intelligence-exchange/api",
+    "dev:web": "npm run dev --workspace @intelligence-exchange/web",
+    "smoke": "vitest run tests/observability.test.ts tests/api.test.ts && node evals/runners/smoke.mjs",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "visual:compare": "node scripts/visual-regression.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "playwright": "^1.59.1",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.5"
+  }
+}

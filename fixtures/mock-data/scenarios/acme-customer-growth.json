@@ -1,0 +1,37 @@
+{
+  "scenarioId": "acme-customer-growth",
+  "title": "Acme customer growth story",
+  "persona": "acme-partner",
+  "narrative": "Acme is growing the active and new customer base while improving repeat behavior, with Loyalists remaining the largest sales segment in the approved aggregate view.",
+  "scope": {
+    "tenantId": "tenant-acme",
+    "brandScope": [
+      "Acme"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's",
+      "Men's",
+      "Home",
+      "Shoes"
+    ]
+  },
+  "surfaceCoverage": [
+    "customers",
+    "assistant",
+    "reports"
+  ],
+  "keySignals": [
+    "Active customers are up 5.4%.",
+    "New customers are up 8.2%.",
+    "Repeat purchase rate improved 2.3 points."
+  ],
+  "canonicalRefs": {
+    "segments": [
+      "Loyalists",
+      "Style Enthusiasts",
+      "Trend Driven",
+      "Occasional Shoppers"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@intelligence-exchange/api",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node --watch --import tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.1",
+    "@intelligence-exchange/observability": "0.1.0",
+    "hono": "^4.12.14",
+    "@intelligence-exchange/agent-core": "0.1.0",
+    "@intelligence-exchange/shared": "0.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3"
+  }
+}

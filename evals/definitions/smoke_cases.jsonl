@@ -1,0 +1,1 @@
+{"case_id":"routing-basic","fixture":"fixtures/replays/basic_exchange_request.json","expected_specialists":["research","briefing"]}

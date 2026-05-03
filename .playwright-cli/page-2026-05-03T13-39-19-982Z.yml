@@ -1,0 +1,33 @@
+- main [ref=e5]:
+  - img "Department store exterior" [ref=e7]
+  - generic [ref=e8]:
+    - generic "Macy's" [ref=e9]:
+      - img "Macy's" [ref=e10]
+    - generic [ref=e11]:
+      - heading "Intelligence Exchange" [level=1] [ref=e12]
+      - paragraph [ref=e13]: Smarter insights. Stronger partnerships.
+    - generic [ref=e14]:
+      - generic [ref=e15]: Work email
+      - textbox "Work email" [ref=e16]:
+        - /placeholder: Enter your work email
+    - generic [ref=e17]:
+      - generic [ref=e18]: Password
+      - generic [ref=e19]:
+        - textbox "Password" [ref=e20]:
+          - /placeholder: Enter your password
+        - img [ref=e21]
+    - generic [ref=e24]:
+      - checkbox "Remember me" [ref=e25]
+      - generic [ref=e26]: Remember me
+    - button "Sign In" [ref=e27] [cursor=pointer]
+    - paragraph [ref=e28]: You will return to Home after sign-in.
+    - generic [ref=e29]: or sign in with
+    - button "Sign in with SSO" [ref=e30] [cursor=pointer]:
+      - img [ref=e31]
+      - text: Sign in with SSO
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - text: Need access?
+        - button "Request access" [ref=e36] [cursor=pointer]
+      - button "Forgot password?" [ref=e37] [cursor=pointer]
+    - paragraph [ref=e38]: © 2024 Macy's, Inc. All rights reserved.

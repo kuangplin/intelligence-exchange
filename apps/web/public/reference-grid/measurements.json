@@ -1,0 +1,92 @@
+[
+  {
+    "screen": "sign-in",
+    "width": 2004,
+    "height": 1244,
+    "baseWidth": 501,
+    "baseHeight": 311,
+    "aspectRatio": 1.6109,
+    "grid": "/reference-grid/sign-in-grid.png",
+    "source": "/screens-hd/sign-in.png"
+  },
+  {
+    "screen": "home",
+    "width": 2020,
+    "height": 1244,
+    "baseWidth": 505,
+    "baseHeight": 311,
+    "aspectRatio": 1.6238,
+    "grid": "/reference-grid/home-grid.png",
+    "source": "/screens-hd/home.png"
+  },
+  {
+    "screen": "assistant",
+    "width": 2008,
+    "height": 1244,
+    "baseWidth": 502,
+    "baseHeight": 311,
+    "aspectRatio": 1.6141,
+    "grid": "/reference-grid/assistant-grid.png",
+    "source": "/screens-hd/assistant.png"
+  },
+  {
+    "screen": "executive",
+    "width": 2004,
+    "height": 1244,
+    "baseWidth": 501,
+    "baseHeight": 311,
+    "aspectRatio": 1.6109,
+    "grid": "/reference-grid/executive-grid.png",
+    "source": "/screens-hd/executive.png"
+  },
+  {
+    "screen": "supplier",
+    "width": 2020,
+    "height": 1244,
+    "baseWidth": 505,
+    "baseHeight": 311,
+    "aspectRatio": 1.6238,
+    "grid": "/reference-grid/supplier-grid.png",
+    "source": "/screens-hd/supplier.png"
+  },
+  {
+    "screen": "promotion",
+    "width": 2008,
+    "height": 1244,
+    "baseWidth": 502,
+    "baseHeight": 311,
+    "aspectRatio": 1.6141,
+    "grid": "/reference-grid/promotion-grid.png",
+    "source": "/screens-hd/promotion.png"
+  },
+  {
+    "screen": "assortment",
+    "width": 2004,
+    "height": 1244,
+    "baseWidth": 501,
+    "baseHeight": 311,
+    "aspectRatio": 1.6109,
+    "grid": "/reference-grid/assortment-grid.png",
+    "source": "/screens-hd/assortment.png"
+  },
+  {
+    "screen": "customer",
+    "width": 2020,
+    "height": 1244,
+    "baseWidth": 505,
+    "baseHeight": 311,
+    "aspectRatio": 1.6238,
+    "grid": "/reference-grid/customer-grid.png",
+    "source": "/screens-hd/customer.png"
+  },
+  {
+    "screen": "reports",
+    "width": 2008,
+    "height": 1244,
+    "baseWidth": 502,
+    "baseHeight": 311,
+    "aspectRatio": 1.6141,
+    "grid": "/reference-grid/reports-grid.png",
+    "source": "/screens-hd/reports.png"
+  }
+]

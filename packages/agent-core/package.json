@@ -1,0 +1,19 @@
+{
+  "name": "@intelligence-exchange/agent-core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@intelligence-exchange/observability": "0.1.0",
+    "@intelligence-exchange/shared": "0.1.0",
+    "@openai/agents": "^0.8.5"
+  }
+}

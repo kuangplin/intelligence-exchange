@@ -1,0 +1,10 @@
+.DS_Store
+.env
+__pycache__/
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+evals/reports/*.json
+evals/reports/*.jsonl

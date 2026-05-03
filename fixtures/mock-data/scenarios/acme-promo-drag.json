@@ -1,0 +1,37 @@
+{
+  "scenarioId": "acme-promo-drag",
+  "title": "Acme mixed performance with promo drag",
+  "persona": "acme-partner",
+  "narrative": "Acme remains ahead on top-line sales, but two promotions are below target ROI and require review before the next funding cycle.",
+  "scope": {
+    "tenantId": "tenant-acme",
+    "brandScope": [
+      "Acme"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's",
+      "Men's",
+      "Home",
+      "Shoes"
+    ]
+  },
+  "surfaceCoverage": [
+    "home",
+    "promotions",
+    "assistant",
+    "reports"
+  ],
+  "keySignals": [
+    "Total promotions are stable, but ROI is flat versus prior period.",
+    "Friends & Family outperforms all other campaigns.",
+    "Two active promotions are below target ROI."
+  ],
+  "canonicalRefs": {
+    "promotions": [
+      "promo-friends-family",
+      "promo-buy-more-save-more",
+      "promo-spring-style"
+    ]
+  }
+}

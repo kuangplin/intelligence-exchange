@@ -1,0 +1,645 @@
+{
+  "metadata": {
+    "fixtureId": "macys-retail-canonical-v1",
+    "description": "Canonical Macy's Intelligence Exchange mock retail dataset for partner and admin scenarios.",
+    "asOf": "2024-05-12T09:00:00.000Z",
+    "currency": "USD",
+    "calendar": {
+      "startDate": "2024-04-01",
+      "endDate": "2024-05-12",
+      "grain": "week"
+    }
+  },
+  "tenants": [
+    {
+      "id": "tenant-acme",
+      "name": "Acme Brands",
+      "type": "partner",
+      "partnerTier": "strategic"
+    },
+    {
+      "id": "tenant-macys",
+      "name": "Macy's",
+      "type": "internal",
+      "partnerTier": "enterprise-admin"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-acme-john-smith",
+      "tenantId": "tenant-acme",
+      "name": "John Smith",
+      "email": "john.smith@acme.example",
+      "role": "partner",
+      "brandScope": [
+        "Acme"
+      ],
+      "categoryScope": [
+        "Beauty",
+        "Women's",
+        "Men's",
+        "Home",
+        "Shoes"
+      ]
+    },
+    {
+      "id": "user-acme-analyst",
+      "tenantId": "tenant-acme",
+      "name": "Acme Analyst",
+      "email": "analyst@acme.example",
+      "role": "partner",
+      "brandScope": [
+        "Acme"
+      ],
+      "categoryScope": [
+        "Beauty",
+        "Women's"
+      ]
+    },
+    {
+      "id": "user-macys-admin",
+      "tenantId": "tenant-macys",
+      "name": "Macy's Admin",
+      "email": "admin@macys.example",
+      "role": "admin",
+      "brandScope": [
+        "Acme",
+        "Apex",
+        "Beacon"
+      ],
+      "categoryScope": [
+        "Beauty",
+        "Women's",
+        "Men's",
+        "Home",
+        "Shoes",
+        "Jewelry"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "brand-acme",
+      "name": "Acme",
+      "tenantId": "tenant-acme",
+      "categories": [
+        "Beauty",
+        "Women's",
+        "Men's",
+        "Home",
+        "Shoes"
+      ]
+    },
+    {
+      "id": "brand-apex",
+      "name": "Apex",
+      "tenantId": "tenant-macys",
+      "categories": [
+        "Beauty",
+        "Men's"
+      ]
+    },
+    {
+      "id": "brand-beacon",
+      "name": "Beacon",
+      "tenantId": "tenant-macys",
+      "categories": [
+        "Home",
+        "Jewelry"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-beauty",
+      "name": "Beauty",
+      "department": "Beauty"
+    },
+    {
+      "id": "cat-womens",
+      "name": "Women's",
+      "department": "Apparel"
+    },
+    {
+      "id": "cat-mens",
+      "name": "Men's",
+      "department": "Apparel"
+    },
+    {
+      "id": "cat-home",
+      "name": "Home",
+      "department": "Home"
+    },
+    {
+      "id": "cat-shoes",
+      "name": "Shoes",
+      "department": "Footwear"
+    },
+    {
+      "id": "cat-jewelry",
+      "name": "Jewelry",
+      "department": "Accessories"
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-nyc-herald",
+      "label": "Herald Square",
+      "channel": "Store",
+      "region": "East",
+      "cluster": "Flagship"
+    },
+    {
+      "id": "store-atl-lenox",
+      "label": "Lenox Square",
+      "channel": "Store",
+      "region": "South",
+      "cluster": "Mall"
+    },
+    {
+      "id": "store-chi-state",
+      "label": "State Street",
+      "channel": "Store",
+      "region": "Midwest",
+      "cluster": "Urban"
+    },
+    {
+      "id": "store-sf-union",
+      "label": "Union Square",
+      "channel": "Store",
+      "region": "West",
+      "cluster": "Urban"
+    },
+    {
+      "id": "channel-dotcom",
+      "label": "macys.com",
+      "channel": "Digital",
+      "region": "National",
+      "cluster": "Digital"
+    }
+  ],
+  "skus": [
+    {
+      "id": "ACM-001",
+      "brand": "Acme",
+      "category": "Beauty",
+      "subcategory": "Skincare",
+      "label": "Acme Brightening Serum",
+      "msrp": 42,
+      "cost": 14,
+      "lifecycleStatus": "core"
+    },
+    {
+      "id": "ACM-002",
+      "brand": "Acme",
+      "category": "Beauty",
+      "subcategory": "Color",
+      "label": "Acme Radiance Palette",
+      "msrp": 36,
+      "cost": 11,
+      "lifecycleStatus": "core"
+    },
+    {
+      "id": "ACM-015",
+      "brand": "Acme",
+      "category": "Women's",
+      "subcategory": "Contemporary",
+      "label": "Acme Satin Slip Dress",
+      "msrp": 98,
+      "cost": 34,
+      "lifecycleStatus": "seasonal"
+    },
+    {
+      "id": "ACM-041",
+      "brand": "Acme",
+      "category": "Shoes",
+      "subcategory": "Sandals",
+      "label": "Acme Block Heel Sandal",
+      "msrp": 89,
+      "cost": 28,
+      "lifecycleStatus": "seasonal"
+    },
+    {
+      "id": "APX-003",
+      "brand": "Apex",
+      "category": "Men's",
+      "subcategory": "Shirts",
+      "label": "Apex Tailored Shirt",
+      "msrp": 74,
+      "cost": 26,
+      "lifecycleStatus": "core"
+    },
+    {
+      "id": "APX-401",
+      "brand": "Apex",
+      "category": "Beauty",
+      "subcategory": "Fragrance",
+      "label": "Apex Citrus Cologne",
+      "msrp": 68,
+      "cost": 22,
+      "lifecycleStatus": "core"
+    },
+    {
+      "id": "BEC-110",
+      "brand": "Beacon",
+      "category": "Home",
+      "subcategory": "Decor",
+      "label": "Beacon Marble Tray",
+      "msrp": 48,
+      "cost": 15,
+      "lifecycleStatus": "core"
+    },
+    {
+      "id": "BEC-211",
+      "brand": "Beacon",
+      "category": "Jewelry",
+      "subcategory": "Fine",
+      "label": "Beacon Gold Hoop",
+      "msrp": 125,
+      "cost": 44,
+      "lifecycleStatus": "core"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-friends-family",
+      "label": "Friends & Family",
+      "promoType": "Percent Off",
+      "brand": "Acme",
+      "category": "Beauty",
+      "startDate": "2024-05-01",
+      "endDate": "2024-05-12",
+      "discountDepth": "25%",
+      "vendorFundingShare": 0.42
+    },
+    {
+      "id": "promo-buy-more-save-more",
+      "label": "Buy More Save More",
+      "promoType": "Tiered",
+      "brand": "Acme",
+      "category": "Women's",
+      "startDate": "2024-04-29",
+      "endDate": "2024-05-12",
+      "discountDepth": "15%-30%",
+      "vendorFundingShare": 0.38
+    },
+    {
+      "id": "promo-beauty-event",
+      "label": "Beauty Event",
+      "promoType": "Gift With Purchase",
+      "brand": "Apex",
+      "category": "Beauty",
+      "startDate": "2024-04-22",
+      "endDate": "2024-05-05",
+      "discountDepth": "Bundle",
+      "vendorFundingShare": 0.31
+    },
+    {
+      "id": "promo-spring-style",
+      "label": "Spring Style Event",
+      "promoType": "Percent Off",
+      "brand": "Acme",
+      "category": "Shoes",
+      "startDate": "2024-04-15",
+      "endDate": "2024-04-28",
+      "discountDepth": "20%",
+      "vendorFundingShare": 0.28
+    },
+    {
+      "id": "promo-clearance-event",
+      "label": "Clearance Event",
+      "promoType": "Markdown",
+      "brand": "Beacon",
+      "category": "Home",
+      "startDate": "2024-05-06",
+      "endDate": "2024-05-12",
+      "discountDepth": "40%",
+      "vendorFundingShare": 0.12
+    }
+  ],
+  "weeklySalesByBrandCategory": [
+    {
+      "week": "2024-04-01",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 7.1,
+      "unitsSold": 820000,
+      "grossMarginPct": 41.9,
+      "channelMix": {
+        "Digital": 0.31,
+        "Store": 0.69
+      }
+    },
+    {
+      "week": "2024-04-08",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 7.6,
+      "unitsSold": 861000,
+      "grossMarginPct": 42.1,
+      "channelMix": {
+        "Digital": 0.32,
+        "Store": 0.68
+      }
+    },
+    {
+      "week": "2024-04-15",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 7.9,
+      "unitsSold": 887000,
+      "grossMarginPct": 41.8,
+      "channelMix": {
+        "Digital": 0.33,
+        "Store": 0.67
+      }
+    },
+    {
+      "week": "2024-04-22",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 8.1,
+      "unitsSold": 901000,
+      "grossMarginPct": 41.4,
+      "channelMix": {
+        "Digital": 0.34,
+        "Store": 0.66
+      }
+    },
+    {
+      "week": "2024-04-29",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 8.4,
+      "unitsSold": 934000,
+      "grossMarginPct": 41.1,
+      "channelMix": {
+        "Digital": 0.35,
+        "Store": 0.65
+      }
+    },
+    {
+      "week": "2024-05-06",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 8.8,
+      "unitsSold": 972000,
+      "grossMarginPct": 40.8,
+      "channelMix": {
+        "Digital": 0.36,
+        "Store": 0.64
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Acme",
+      "category": "Beauty",
+      "netSalesM": 9.1,
+      "unitsSold": 1004000,
+      "grossMarginPct": 40.7,
+      "channelMix": {
+        "Digital": 0.36,
+        "Store": 0.64
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Acme",
+      "category": "Women's",
+      "netSalesM": 6.4,
+      "unitsSold": 740000,
+      "grossMarginPct": 39.6,
+      "channelMix": {
+        "Digital": 0.28,
+        "Store": 0.72
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Acme",
+      "category": "Men's",
+      "netSalesM": 5.2,
+      "unitsSold": 603000,
+      "grossMarginPct": 40.2,
+      "channelMix": {
+        "Digital": 0.22,
+        "Store": 0.78
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Acme",
+      "category": "Home",
+      "netSalesM": 5.0,
+      "unitsSold": 412000,
+      "grossMarginPct": 42.7,
+      "channelMix": {
+        "Digital": 0.18,
+        "Store": 0.82
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Apex",
+      "category": "Beauty",
+      "netSalesM": 14.8,
+      "unitsSold": 1710000,
+      "grossMarginPct": 39.4,
+      "channelMix": {
+        "Digital": 0.29,
+        "Store": 0.71
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Apex",
+      "category": "Men's",
+      "netSalesM": 16.2,
+      "unitsSold": 1900000,
+      "grossMarginPct": 40.1,
+      "channelMix": {
+        "Digital": 0.24,
+        "Store": 0.76
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Beacon",
+      "category": "Home",
+      "netSalesM": 14.2,
+      "unitsSold": 560000,
+      "grossMarginPct": 43.3,
+      "channelMix": {
+        "Digital": 0.21,
+        "Store": 0.79
+      }
+    },
+    {
+      "week": "2024-05-12",
+      "brand": "Beacon",
+      "category": "Jewelry",
+      "netSalesM": 9.0,
+      "unitsSold": 104000,
+      "grossMarginPct": 46.8,
+      "channelMix": {
+        "Digital": 0.17,
+        "Store": 0.83
+      }
+    }
+  ],
+  "inventoryStatus": [
+    {
+      "sku": "ACM-002",
+      "brand": "Acme",
+      "category": "Beauty",
+      "storesAtRisk": 214,
+      "oosRatePct": 12.4,
+      "daysOfSupply": 16,
+      "leadTimeDays": 9
+    },
+    {
+      "sku": "ACM-015",
+      "brand": "Acme",
+      "category": "Women's",
+      "storesAtRisk": 176,
+      "oosRatePct": 10.0,
+      "daysOfSupply": 18,
+      "leadTimeDays": 8
+    },
+    {
+      "sku": "ACM-041",
+      "brand": "Acme",
+      "category": "Shoes",
+      "storesAtRisk": 142,
+      "oosRatePct": 9.4,
+      "daysOfSupply": 19,
+      "leadTimeDays": 11
+    },
+    {
+      "sku": "APX-401",
+      "brand": "Apex",
+      "category": "Beauty",
+      "storesAtRisk": 124,
+      "oosRatePct": 8.7,
+      "daysOfSupply": 21,
+      "leadTimeDays": 7
+    }
+  ],
+  "promotionPerformance": [
+    {
+      "promotionId": "promo-friends-family",
+      "promotion": "Friends & Family",
+      "brand": "Acme",
+      "incrementalSalesM": 1.9,
+      "incrementalUnitsM": 0.26,
+      "liftPct": 18.2,
+      "roi": 5.6
+    },
+    {
+      "promotionId": "promo-buy-more-save-more",
+      "promotion": "Buy More Save More",
+      "brand": "Acme",
+      "incrementalSalesM": 1.3,
+      "incrementalUnitsM": 0.18,
+      "liftPct": 14.1,
+      "roi": 4.2
+    },
+    {
+      "promotionId": "promo-beauty-event",
+      "promotion": "Beauty Event",
+      "brand": "Apex",
+      "incrementalSalesM": 1.1,
+      "incrementalUnitsM": 0.14,
+      "liftPct": 12.3,
+      "roi": 3.6
+    },
+    {
+      "promotionId": "promo-spring-style",
+      "promotion": "Spring Style Event",
+      "brand": "Acme",
+      "incrementalSalesM": 1.0,
+      "incrementalUnitsM": 0.13,
+      "liftPct": 11.4,
+      "roi": 2.8
+    },
+    {
+      "promotionId": "promo-clearance-event",
+      "promotion": "Clearance Event",
+      "brand": "Beacon",
+      "incrementalSalesM": 0.8,
+      "incrementalUnitsM": 0.09,
+      "liftPct": 8.7,
+      "roi": 1.4
+    }
+  ],
+  "customerSegments": [
+    {
+      "segment": "Loyalists",
+      "salesSharePct": 36.4,
+      "vsPriorPct": 6.7,
+      "activeCustomersM": 1.74
+    },
+    {
+      "segment": "Style Enthusiasts",
+      "salesSharePct": 25.1,
+      "vsPriorPct": 4.6,
+      "activeCustomersM": 1.2
+    },
+    {
+      "segment": "Trend Driven",
+      "salesSharePct": 17.2,
+      "vsPriorPct": 2.3,
+      "activeCustomersM": 0.82
+    },
+    {
+      "segment": "Occasional Shoppers",
+      "salesSharePct": 7.5,
+      "vsPriorPct": 1.0,
+      "activeCustomersM": 0.36
+    }
+  ],
+  "reports": [
+    {
+      "id": "weekly-executive-summary",
+      "module": "executive_dashboard",
+      "name": "Weekly Executive Summary"
+    },
+    {
+      "id": "brand-performance-report",
+      "module": "partner_dashboard",
+      "name": "Brand Performance Report"
+    },
+    {
+      "id": "promotion-lift-report",
+      "module": "promotions",
+      "name": "Promotion Lift Report"
+    },
+    {
+      "id": "inventory-health-report",
+      "module": "assortment_supply",
+      "name": "Inventory Health Report"
+    },
+    {
+      "id": "customer-insights-report",
+      "module": "customers",
+      "name": "Customer Insights Report"
+    }
+  ],
+  "assistantConversations": [
+    {
+      "id": "conversation-001",
+      "title": "Brand performance last 12 weeks",
+      "workflow": "performance"
+    },
+    {
+      "id": "conversation-002",
+      "title": "Promotion lift analysis",
+      "workflow": "promotions"
+    },
+    {
+      "id": "conversation-003",
+      "title": "Inventory risk summary",
+      "workflow": "inventory"
+    }
+  ]
+}

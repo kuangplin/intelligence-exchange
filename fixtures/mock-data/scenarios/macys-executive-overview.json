@@ -1,0 +1,44 @@
+{
+  "scenarioId": "macys-executive-overview",
+  "title": "Macy's cross-brand executive overview",
+  "persona": "macys-admin",
+  "narrative": "Macy's leaders can view the full cross-brand portfolio, with Acme leading Beauty, Apex leading Men's, and Beacon stabilizing Home and Jewelry performance.",
+  "scope": {
+    "tenantId": "tenant-macys",
+    "brandScope": [
+      "Acme",
+      "Apex",
+      "Beacon"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's",
+      "Men's",
+      "Home",
+      "Shoes",
+      "Jewelry"
+    ]
+  },
+  "surfaceCoverage": [
+    "home",
+    "executive_dashboard",
+    "partner_dashboard",
+    "promotions",
+    "assortment_supply",
+    "customers",
+    "reports",
+    "assistant"
+  ],
+  "keySignals": [
+    "Portfolio sales are up 8.4%.",
+    "Beauty and Women's lead growth, while Home remains stable.",
+    "Cross-brand visibility reveals concentrated inventory risk and promotion variability."
+  ],
+  "canonicalRefs": {
+    "brands": [
+      "brand-acme",
+      "brand-apex",
+      "brand-beacon"
+    ]
+  }
+}

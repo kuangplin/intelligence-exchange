@@ -1,0 +1,34 @@
+{
+  "scenarioId": "acme-inventory-pressure",
+  "title": "Acme inventory pressure",
+  "persona": "acme-partner",
+  "narrative": "Acme has healthy demand but is developing concentrated supply risk in Beauty and Women's, with a small set of fast-moving SKUs creating outsized exposure.",
+  "scope": {
+    "tenantId": "tenant-acme",
+    "brandScope": [
+      "Acme"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's",
+      "Shoes"
+    ]
+  },
+  "surfaceCoverage": [
+    "assortment_supply",
+    "assistant",
+    "reports"
+  ],
+  "keySignals": [
+    "In-stock percentage is down 1.9 points versus prior period.",
+    "ACM-002 and ACM-015 drive the largest at-risk store counts.",
+    "Lead time is widening, increasing replenishment risk."
+  ],
+  "canonicalRefs": {
+    "skus": [
+      "ACM-002",
+      "ACM-015",
+      "ACM-041"
+    ]
+  }
+}

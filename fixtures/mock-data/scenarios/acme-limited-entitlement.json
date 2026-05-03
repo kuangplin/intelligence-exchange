@@ -1,0 +1,35 @@
+{
+  "scenarioId": "acme-limited-entitlement",
+  "title": "Acme limited-entitlement partner",
+  "persona": "limited-partner",
+  "narrative": "A restricted Acme analyst can view only home, partner performance, and report surfaces for Beauty and Women's, with no AI assistant, promotions, customer, or executive access.",
+  "scope": {
+    "tenantId": "tenant-acme",
+    "brandScope": [
+      "Acme"
+    ],
+    "categoryScope": [
+      "Beauty",
+      "Women's"
+    ]
+  },
+  "surfaceCoverage": [
+    "home",
+    "partner_dashboard",
+    "reports"
+  ],
+  "keySignals": [
+    "Only entitled brand and category rows are visible.",
+    "Only partner report surfaces remain available.",
+    "No AI conversations or customer insight surfaces are exposed."
+  ],
+  "canonicalRefs": {
+    "brands": [
+      "brand-acme"
+    ],
+    "categories": [
+      "cat-beauty",
+      "cat-womens"
+    ]
+  }
+}

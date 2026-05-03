@@ -1,0 +1,184 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - generic "Macy's" [ref=e8]:
+          - img "Macy's" [ref=e172]
+        - generic [ref=e10]: Intelligence Exchange
+      - generic [ref=e349]:
+        - 'button "Date Range: May 1 - May 12, 2024" [ref=e350] [cursor=pointer]'
+        - button "Filters" [ref=e351] [cursor=pointer]:
+          - img [ref=e352]
+          - text: Filters
+        - button [ref=e354] [cursor=pointer]:
+          - img [ref=e355]
+      - generic [ref=e13]:
+        - button "Notifications" [ref=e14] [cursor=pointer]:
+          - img [ref=e15]
+        - button "Help" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+        - generic [ref=e23]:
+          - generic [ref=e24]: JS
+          - generic [ref=e25]:
+            - strong [ref=e26]: John Smith
+            - generic [ref=e27]: Acme Brands
+    - generic [ref=e28]:
+      - complementary [ref=e29]:
+        - navigation "Primary" [ref=e30]:
+          - button "Home" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Home
+          - button "AI Assistant" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e42]: AI Assistant
+          - button "Dashboards" [ref=e44] [cursor=pointer]:
+            - img [ref=e45]
+            - generic [ref=e50]: Dashboards
+            - img [ref=e51]
+          - generic [ref=e53]:
+            - button "Promotions" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+              - generic [ref=e59]: Promotions
+            - generic [ref=e359]:
+              - button "Promotion Performance" [ref=e360] [cursor=pointer]
+              - button "Promotion Calendar" [ref=e361] [cursor=pointer]
+              - button "Funding & ROI" [ref=e362] [cursor=pointer]
+          - button "Assortment & Supply" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - generic [ref=e65]: Assortment & Supply
+          - button "Customers" [ref=e67] [cursor=pointer]:
+            - img [ref=e68]
+            - generic [ref=e73]: Customers
+          - button "Reports" [ref=e75] [cursor=pointer]:
+            - img [ref=e76]
+            - generic [ref=e80]: Reports
+          - button "Data Studio" [ref=e82] [cursor=pointer]:
+            - img [ref=e83]
+            - generic [ref=e87]: Data Studio
+          - button "Settings" [ref=e89] [cursor=pointer]:
+            - img [ref=e90]
+            - generic [ref=e93]: Settings
+          - button "Help & Support" [ref=e95] [cursor=pointer]:
+            - img [ref=e96]
+            - generic [ref=e100]: Help & Support
+        - button "Collapse" [ref=e101] [cursor=pointer]:
+          - img [ref=e102]
+          - text: Collapse
+      - main [ref=e105]:
+        - generic [ref=e363]:
+          - heading "Promotion Performance" [level=1] [ref=e365]
+          - generic [ref=e366]:
+            - article [ref=e367]:
+              - generic [ref=e368]: Total Promotions
+              - strong [ref=e370]: "42"
+              - generic [ref=e371]: vs Apr 1 - Apr 12
+            - article [ref=e372]:
+              - generic [ref=e373]: Incremental Sales
+              - generic [ref=e374]:
+                - strong [ref=e375]: $8.7M
+                - generic [ref=e376]: +11.2%
+              - generic [ref=e377]: vs Apr 1 - Apr 12
+            - article [ref=e378]:
+              - generic [ref=e379]: Incremental Units
+              - generic [ref=e380]:
+                - strong [ref=e381]: 1.1M
+                - generic [ref=e382]: +8.7%
+              - generic [ref=e383]: vs Apr 1 - Apr 12
+            - article [ref=e384]:
+              - generic [ref=e385]: Lift %
+              - generic [ref=e386]:
+                - strong [ref=e387]: 15.3%
+                - generic [ref=e388]: +1.2pp
+              - generic [ref=e389]: vs Apr 1 - Apr 12
+            - article [ref=e390]:
+              - generic [ref=e391]: ROI
+              - strong [ref=e393]: 4.2x
+              - generic [ref=e394]: vs Apr 1 - Apr 12
+          - generic [ref=e395]:
+            - generic [ref=e396]:
+              - heading "Incremental Sales Over Time" [level=3] [ref=e398]
+              - generic [ref=e400]:
+                - generic [ref=e401]:
+                  - generic [ref=e402]: $3M
+                  - generic [ref=e403]: $2M
+                  - generic [ref=e404]: $1M
+                - generic [ref=e405]:
+                  - img [ref=e406]
+                  - generic [ref=e424]:
+                    - generic [ref=e425]: Apr 1
+                    - generic [ref=e426]: Apr 8
+                    - generic [ref=e427]: Apr 15
+                    - generic [ref=e428]: Apr 22
+                    - generic [ref=e429]: Apr 29
+                    - generic [ref=e430]: May 6
+                    - generic [ref=e431]: May 12
+            - generic [ref=e432]:
+              - heading "Top Promotions" [level=3] [ref=e434]
+              - generic [ref=e435]:
+                - generic [ref=e436]:
+                  - generic [ref=e437]: Promotion
+                  - generic [ref=e438]: Incremental Sales
+                  - generic [ref=e439]: ROI
+                - generic [ref=e440]:
+                  - generic [ref=e441]: Friends & Family
+                  - generic [ref=e442]: $1.9M
+                  - generic [ref=e443]: 5.6x
+                - generic [ref=e444]:
+                  - generic [ref=e445]: Buy More, Save More
+                  - generic [ref=e446]: $1.3M
+                  - generic [ref=e447]: 4.5x
+                - generic [ref=e448]:
+                  - generic [ref=e449]: Beauty Only
+                  - generic [ref=e450]: $1.1M
+                  - generic [ref=e451]: 3.8x
+                - generic [ref=e452]:
+                  - generic [ref=e453]: Spring Style Event
+                  - generic [ref=e454]: $1.0M
+                  - generic [ref=e455]: 3.4x
+                - generic [ref=e456]:
+                  - generic [ref=e457]: Clearance Event
+                  - generic [ref=e458]: $0.8M
+                  - generic [ref=e459]: 2.1x
+                - button "View all promotions" [ref=e460] [cursor=pointer]
+            - generic [ref=e461]:
+              - heading "Promotion Performance by Category" [level=3] [ref=e463]
+              - generic [ref=e464]:
+                - generic [ref=e465]:
+                  - generic [ref=e466]: Category
+                  - generic [ref=e467]: Incremental Sales
+                  - generic [ref=e468]: Lift %
+                  - generic [ref=e469]: ROI
+                - generic [ref=e470]:
+                  - generic [ref=e471]: Beauty
+                  - generic [ref=e474]: $5.0M
+                  - generic [ref=e475]: 18.2%
+                  - generic [ref=e476]: 4.8x
+                - generic [ref=e477]:
+                  - generic [ref=e478]: Women's
+                  - generic [ref=e481]: $2.7M
+                  - generic [ref=e482]: 16.1%
+                  - generic [ref=e483]: 4.1x
+                - generic [ref=e484]:
+                  - generic [ref=e485]: Men's
+                  - generic [ref=e488]: $1.2M
+                  - generic [ref=e489]: 12.3%
+                  - generic [ref=e490]: 3.8x
+                - generic [ref=e491]:
+                  - generic [ref=e492]: Shoes
+                  - generic [ref=e495]: $0.9M
+                  - generic [ref=e496]: 11.4%
+                  - generic [ref=e497]: 3.0x
+                - generic [ref=e498]:
+                  - generic [ref=e499]: Home
+                  - generic [ref=e502]: $0.6M
+                  - generic [ref=e503]: 8.7%
+                  - generic [ref=e504]: 2.4x
+            - generic [ref=e505]:
+              - generic [ref=e506]:
+                - heading "Insights" [level=3] [ref=e507]
+                - button "View all insights" [ref=e508] [cursor=pointer]
+              - list [ref=e509]:
+                - listitem [ref=e510]: Friends & Family delivered the highest incremental sales.
+                - listitem [ref=e511]: Beauty promotions had the highest lift.
+                - listitem [ref=e512]: Two promotions had negative ROI.
+  - alert [ref=e171]

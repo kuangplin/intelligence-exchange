@@ -1,0 +1,12 @@
+{
+  "task_id": "basic-exchange-request",
+  "user_goal": "Summarize the latest analyst notes and draft a concise market brief.",
+  "constraints": [
+    "Prefer explicit assumptions",
+    "Return a short executive summary first"
+  ],
+  "context": {
+    "audience": "portfolio-manager",
+    "channel": "web-dashboard"
+  }
+}

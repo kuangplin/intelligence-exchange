@@ -1,0 +1,208 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - generic "Macy's" [ref=e8]:
+          - img "Macy's" [ref=e172]
+        - generic [ref=e10]: Intelligence Exchange
+      - generic [ref=e12]:
+        - 'button "Date Range: May 1 - May 12, 2024" [ref=e173] [cursor=pointer]'
+        - button "Filters" [ref=e174] [cursor=pointer]:
+          - img [ref=e175]
+          - text: Filters
+        - button [ref=e177] [cursor=pointer]:
+          - img [ref=e178]
+      - generic [ref=e13]:
+        - button "Notifications" [ref=e14] [cursor=pointer]:
+          - img [ref=e15]
+        - button "Help" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+        - generic [ref=e23]:
+          - generic [ref=e24]: JS
+          - generic [ref=e25]:
+            - strong [ref=e26]: John Smith
+            - generic [ref=e27]: Acme Brands
+    - generic [ref=e28]:
+      - complementary [ref=e29]:
+        - navigation "Primary" [ref=e30]:
+          - button "Home" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Home
+          - button "AI Assistant" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e42]: AI Assistant
+          - button "Dashboards" [ref=e44] [cursor=pointer]:
+            - img [ref=e45]
+            - generic [ref=e50]: Dashboards
+            - img [ref=e51]
+          - button "Promotions" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - generic [ref=e59]: Promotions
+          - button "Assortment & Supply" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - generic [ref=e65]: Assortment & Supply
+          - generic [ref=e66]:
+            - button "Customers" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+              - generic [ref=e73]: Customers
+            - generic [ref=e182]:
+              - button "Customer Overview" [ref=e183] [cursor=pointer]
+              - button "Segments" [ref=e184] [cursor=pointer]
+              - button "Behavior" [ref=e185] [cursor=pointer]
+              - button "Loyalty" [ref=e186] [cursor=pointer]
+          - button "Reports" [ref=e75] [cursor=pointer]:
+            - img [ref=e76]
+            - generic [ref=e80]: Reports
+          - button "Data Studio" [ref=e82] [cursor=pointer]:
+            - img [ref=e83]
+            - generic [ref=e87]: Data Studio
+          - button "Settings" [ref=e89] [cursor=pointer]:
+            - img [ref=e90]
+            - generic [ref=e93]: Settings
+          - button "Help & Support" [ref=e95] [cursor=pointer]:
+            - img [ref=e96]
+            - generic [ref=e100]: Help & Support
+        - button "Collapse" [ref=e101] [cursor=pointer]:
+          - img [ref=e102]
+          - text: Collapse
+      - main [ref=e105]:
+        - generic [ref=e187]:
+          - heading "Customer Overview" [level=1] [ref=e189]
+          - generic [ref=e190]:
+            - article [ref=e191]:
+              - generic [ref=e192]: Active Customers
+              - generic [ref=e193]:
+                - strong [ref=e194]: 4.8M
+                - generic [ref=e195]: +5.4%
+              - generic [ref=e196]: vs Apr 1 - Apr 12
+            - article [ref=e197]:
+              - generic [ref=e198]: New Customers
+              - generic [ref=e199]:
+                - strong [ref=e200]: 289K
+                - generic [ref=e201]: +8.2%
+              - generic [ref=e202]: vs Apr 1 - Apr 12
+            - article [ref=e203]:
+              - generic [ref=e204]: Repeat Purchase Rate
+              - generic [ref=e205]:
+                - strong [ref=e206]: 67.3%
+                - generic [ref=e207]: +2.3pp
+              - generic [ref=e208]: vs Apr 1 - Apr 12
+            - article [ref=e209]:
+              - generic [ref=e210]: Customer Lifetime Value
+              - generic [ref=e211]:
+                - strong [ref=e212]: $432
+                - generic [ref=e213]: +6.1%
+              - generic [ref=e214]: vs Apr 1 - Apr 12
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - heading "Customers Over Time" [level=3] [ref=e218]
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: 6M
+                  - generic [ref=e223]: 4M
+                  - generic [ref=e224]: 2M
+                - generic [ref=e225]:
+                  - img [ref=e226]
+                  - generic [ref=e241]:
+                    - generic [ref=e242]: Apr 7
+                    - generic [ref=e243]: Apr 14
+                    - generic [ref=e244]: Apr 21
+                    - generic [ref=e245]: Apr 28
+                    - generic [ref=e246]: May 5
+            - generic [ref=e247]:
+              - heading "Top Segments by Sales" [level=3] [ref=e249]
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - generic [ref=e252]: Segment
+                  - generic [ref=e253]: "% of Sales"
+                  - generic [ref=e254]: vs Prior Period
+                - generic [ref=e255]:
+                  - generic [ref=e256]: Loyalists
+                  - generic [ref=e257]: 34.8%
+                  - generic [ref=e258]: +6.7%
+                - generic [ref=e259]:
+                  - generic [ref=e260]: Style Enthusiasts
+                  - generic [ref=e261]: 25.1%
+                  - generic [ref=e262]: +4.6%
+                - generic [ref=e263]:
+                  - generic [ref=e264]: Trend Driven
+                  - generic [ref=e265]: 17.2%
+                  - generic [ref=e266]: +2.1%
+                - generic [ref=e267]:
+                  - generic [ref=e268]: Value Seekers
+                  - generic [ref=e269]: 11.1%
+                  - generic [ref=e270]: +3.1%
+                - generic [ref=e271]:
+                  - generic [ref=e272]: Occasional Shoppers
+                  - generic [ref=e273]: 7.5%
+                  - generic [ref=e274]: +1.0%
+                - button "View all segments" [ref=e275] [cursor=pointer]
+              - generic [ref=e276]:
+                - heading "Top Customer Locations" [level=3] [ref=e277]
+                - generic [ref=e278]:
+                  - img "Sales heatmap by state" [ref=e279]:
+                    - 'button "Alabama: 38% sales index" [ref=e280] [cursor=pointer]'
+                    - 'button "Alaska: 45% sales index" [ref=e281] [cursor=pointer]'
+                    - 'button "Arizona: 61% sales index" [ref=e282] [cursor=pointer]'
+                    - 'button "Arkansas: 59% sales index" [ref=e283] [cursor=pointer]'
+                    - 'button "California: 88% sales index" [ref=e284] [cursor=pointer]'
+                    - 'button "Colorado: 55% sales index" [ref=e285] [cursor=pointer]'
+                    - 'button "Connecticut: 56% sales index" [ref=e286] [cursor=pointer]'
+                    - 'button "Delaware: 39% sales index" [ref=e287] [cursor=pointer]'
+                    - 'button "District of Columbia: 71% sales index" [ref=e288] [cursor=pointer]'
+                    - 'button "Florida: 91% sales index" [ref=e289] [cursor=pointer]'
+                    - 'button "Georgia: 74% sales index" [ref=e290] [cursor=pointer]'
+                    - 'button "Hawaii: 43% sales index" [ref=e291] [cursor=pointer]'
+                    - 'button "Idaho: 50% sales index" [ref=e292] [cursor=pointer]'
+                    - 'button "Illinois: 66% sales index" [ref=e293] [cursor=pointer]'
+                    - 'button "Indiana: 40% sales index" [ref=e294] [cursor=pointer]'
+                    - 'button "Iowa: 47% sales index" [ref=e295] [cursor=pointer]'
+                    - 'button "Kansas: 54% sales index" [ref=e296] [cursor=pointer]'
+                    - 'button "Kentucky: 61% sales index" [ref=e297] [cursor=pointer]'
+                    - 'button "Louisiana: 44% sales index" [ref=e298] [cursor=pointer]'
+                    - 'button "Maine: 51% sales index" [ref=e299] [cursor=pointer]'
+                    - 'button "Maryland: 65% sales index" [ref=e300] [cursor=pointer]'
+                    - 'button "Massachusetts: 62% sales index" [ref=e301] [cursor=pointer]'
+                    - 'button "Michigan: 58% sales index" [ref=e302] [cursor=pointer]'
+                    - 'button "Minnesota: 55% sales index" [ref=e303] [cursor=pointer]'
+                    - 'button "Mississippi: 38% sales index" [ref=e304] [cursor=pointer]'
+                    - 'button "Missouri: 45% sales index" [ref=e305] [cursor=pointer]'
+                    - 'button "Montana: 52% sales index" [ref=e306] [cursor=pointer]'
+                    - 'button "Nebraska: 59% sales index" [ref=e307] [cursor=pointer]'
+                    - 'button "Nevada: 60% sales index" [ref=e308] [cursor=pointer]'
+                    - 'button "New Hampshire: 49% sales index" [ref=e309] [cursor=pointer]'
+                    - 'button "New Jersey: 67% sales index" [ref=e310] [cursor=pointer]'
+                    - 'button "New Mexico: 39% sales index" [ref=e311] [cursor=pointer]'
+                    - 'button "New York: 79% sales index" [ref=e312] [cursor=pointer]'
+                    - 'button "North Carolina: 72% sales index" [ref=e313] [cursor=pointer]'
+                    - 'button "North Dakota: 60% sales index" [ref=e314] [cursor=pointer]'
+                    - 'button "Ohio: 57% sales index" [ref=e315] [cursor=pointer]'
+                    - 'button "Oklahoma: 50% sales index" [ref=e316] [cursor=pointer]'
+                    - 'button "Oregon: 57% sales index" [ref=e317] [cursor=pointer]'
+                    - 'button "Pennsylvania: 69% sales index" [ref=e318] [cursor=pointer]'
+                    - 'button "Rhode Island: 47% sales index" [ref=e319] [cursor=pointer]'
+                    - 'button "South Carolina: 54% sales index" [ref=e320] [cursor=pointer]'
+                    - 'button "South Dakota: 61% sales index" [ref=e321] [cursor=pointer]'
+                    - 'button "Tennessee: 59% sales index" [ref=e322] [cursor=pointer]'
+                    - 'button "Texas: 82% sales index" [ref=e323] [cursor=pointer]'
+                    - 'button "Utah: 58% sales index" [ref=e324] [cursor=pointer]'
+                    - 'button "Vermont: 41% sales index" [ref=e325] [cursor=pointer]'
+                    - 'button "Virginia: 64% sales index" [ref=e326] [cursor=pointer]'
+                    - 'button "Washington: 63% sales index" [ref=e327] [cursor=pointer]'
+                    - 'button "West Virginia: 38% sales index" [ref=e328] [cursor=pointer]'
+                    - 'button "Wisconsin: 45% sales index" [ref=e329] [cursor=pointer]'
+                    - 'button "Wyoming: 52% sales index" [ref=e330] [cursor=pointer]'
+                  - generic [ref=e331]:
+                    - generic [ref=e332]:
+                      - strong [ref=e333]: Florida
+                      - generic [ref=e334]: 91% sales index
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: Low
+                      - generic [ref=e341]: High
+            - generic [ref=e342]:
+              - heading "Insights" [level=3] [ref=e344]
+              - list [ref=e345]:
+                - listitem [ref=e346]: Active customers grew 5.4% vs prior period.
+                - listitem [ref=e347]: Repeat purchase rate improved 2.3pp.
+                - listitem [ref=e348]: Loyalists are driving the most sales growth.
+  - alert [ref=e171]
