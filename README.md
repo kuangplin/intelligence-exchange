@@ -19,6 +19,15 @@ npm run check
 npm run smoke
 ```
 
+## Run The App
+
+```bash
+make
+```
+
+The default `make` target starts both the API on `http://localhost:4000` and the web app on `http://localhost:3000`. `make run` and `make dev` are equivalent aliases.
+The command fails fast if either port is already occupied so it does not leave the stack half-started.
+
 ## Product And Delivery Docs
 
 The repository now includes a dedicated product and execution surface for Macy's Intelligence Exchange:
