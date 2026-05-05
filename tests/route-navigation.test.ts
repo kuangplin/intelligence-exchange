@@ -33,6 +33,23 @@ function getTrackerStatusMap(tracker: string) {
   return new Map(extractTrackerRows(tracker).map((row) => [row.screenId, row.status] as const));
 }
 
+function extractInventoryRows(inventory: string) {
+  return inventory
+    .split("\n")
+    .filter((line) => line.startsWith("| `"))
+    .map((line) => {
+      const cells = line.split("|").map((cell) => cell.trim());
+      return {
+        screenId: cells[1].replace(/`/g, ""),
+        status: cells[7].replace(/`/g, "")
+      };
+    });
+}
+
+function getInventoryStatusMap(inventory: string) {
+  return new Map(extractInventoryRows(inventory).map((row) => [row.screenId, row.status] as const));
+}
+
 describe("route navigation docs and shell surface", () => {
   it("keeps the route matrix and tracker rows aligned", () => {
     const routeRequirements = readWorkspaceFile("docs/product/requirements/screens/route-navigation-requirements.md");
@@ -65,7 +82,7 @@ describe("route navigation docs and shell surface", () => {
     expect(pageSource).toContain('help: "help.center"');
   });
 
-  it("keeps the W03 dashboard subnav routes explicit without overclaiming completion", () => {
+  it("keeps the W03 dashboard subnav routes explicit without overclaiming verification", () => {
     const pageSource = readWorkspaceFile("apps/web/app/page.tsx");
     const routeRequirements = readWorkspaceFile("docs/product/requirements/screens/route-navigation-requirements.md");
     const tracker = readWorkspaceFile("docs/delivery/screen-completion-tracker.md");
@@ -92,10 +109,10 @@ describe("route navigation docs and shell surface", () => {
     expect(pageSource).toContain("Partner-scoped supplier rollup with admin-only comparisons hidden by entitlement.");
     expect(pageSource).toContain('case "dashboards.supplier-performance":');
 
-    expect(statusById.get("dashboards.executive-overview")).toBe("verified");
-    expect(statusById.get("dashboards.sales-trends")).toBe("verified");
-    expect(statusById.get("dashboards.category-performance")).toBe("verified");
-    expect(statusById.get("dashboards.supplier-performance")).toBe("verified");
+    expect(statusById.get("dashboards.executive-overview")).toBe("in-progress");
+    expect(statusById.get("dashboards.sales-trends")).toBe("in-progress");
+    expect(statusById.get("dashboards.category-performance")).toBe("in-progress");
+    expect(statusById.get("dashboards.supplier-performance")).toBe("in-progress");
   });
 
   it("keeps sign-in fallback and restore behavior explicit in the shell", () => {
@@ -104,10 +121,42 @@ describe("route navigation docs and shell surface", () => {
     expect(pageSource).toContain('const routeRegistryCompatibility = {');
     expect(pageSource).toContain('signin: { hash: "sign-in" }');
     expect(pageSource).toContain('const [intendedRoute, setIntendedRoute] = useState<ScreenId>("home");');
-    expect(pageSource).toContain('const nextRoute = "home";');
-    expect(pageSource).toContain('window.history.replaceState(null, "", `#${canonicalRouteHash(nextRoute)}`);');
+    expect(pageSource).toContain('const nextRoute = requestedProtectedRoute ?? "home";');
+    expect(pageSource).toContain('const nextHash = `#${canonicalRouteHash(nextRoute)}`;');
     expect(pageSource).toContain('if (!isValidWorkEmail(normalizedEmail)) {');
     expect(pageSource).toContain('Enter a valid work email address.');
+  });
+
+  it("keeps runtime brand and hero assets on high-resolution or vector sources", () => {
+    const pageSource = readWorkspaceFile("apps/web/app/page.tsx");
+    const layoutSource = readWorkspaceFile("apps/web/app/layout.tsx");
+
+    expect(pageSource).toContain('src="/generated/macys-wordmark-ref-c.png"');
+    expect(pageSource).toContain("width={360}");
+    expect(pageSource).toContain("height={120}");
+    expect(pageSource).toContain("unoptimized");
+    expect(pageSource).toContain('src="/generated/signin-hero.png"');
+    expect(pageSource).toContain("width={1024}");
+    expect(pageSource).toContain("height={1536}");
+    expect(layoutSource).toContain('icon: "/icon.svg"');
+    expect(layoutSource).toContain('shortcut: "/icon.svg"');
+  });
+
+  it("scales line charts from the actual data range instead of a fixed maximum", () => {
+    const pageSource = readWorkspaceFile("apps/web/app/page.tsx");
+
+    expect(pageSource).toContain("function trendAxisBounds(values: number[], comparison: number[] = [])");
+    expect(pageSource).toContain("function trendAxisLabels(values: number[], comparison: number[] = [], formatAxis: (value: number) => string)");
+    expect(pageSource).toContain("const domain = trendAxisBounds(primary, secondary ?? []);");
+    expect(pageSource).toContain("const scaleValue = (value: number) => 8 + ((value - domain.lower) / range) * 76;");
+    expect(pageSource).toContain("const axisLabels = trendAxisLabels(values, comparison, (value) => formatCurrencyMillions(value));");
+    expect(pageSource).toContain("{axisLabels.map((label) => (");
+    expect(pageSource).toContain("yLabels={trendAxisLabels(values, comparison, (value) => formatCurrencyMillions(value))}");
+    expect(pageSource).toContain("yLabels={trendAxisLabels(values, [], (value) => `${value.toFixed(1)}x`)}");
+    expect(pageSource).toContain("yLabels={trendAxisLabels(values, comparison, (value) => formatPercent(value))}");
+    expect(pageSource).toContain("yLabels={trendAxisLabels(values, [], (value) => `${value.toFixed(1)}M`)}");
+    expect(pageSource).not.toContain("<span>$150M</span>");
+    expect(pageSource).not.toContain("normalizedTrend(");
   });
 
   it("keeps governed assistant UI states wired to fixture-backed responses", () => {
@@ -127,7 +176,6 @@ describe("route navigation docs and shell surface", () => {
 
   it("marks W00 shell destinations as implemented without claiming full verification", () => {
     const tracker = readWorkspaceFile("docs/delivery/screen-completion-tracker.md");
-    const trackerRows = extractTrackerRows(tracker);
     const statusById = getTrackerStatusMap(tracker);
     const shellIds = [
       "data-studio.catalog",
@@ -149,7 +197,23 @@ describe("route navigation docs and shell surface", () => {
     ];
 
     for (const screenId of shellIds) {
-      expect(statusById.get(screenId)).toBe("verified");
+      expect(statusById.get(screenId)).toBe("planned");
+    }
+  });
+
+  it("keeps implemented surfaces aligned between inventory and tracker", () => {
+    const inventory = readWorkspaceFile("docs/product/requirements/screens/screen-inventory-matrix.md");
+    const tracker = readWorkspaceFile("docs/delivery/screen-completion-tracker.md");
+    const inventoryStatusById = getInventoryStatusMap(inventory);
+    const trackerStatusById = getTrackerStatusMap(tracker);
+
+    for (const [screenId, trackerStatus] of trackerStatusById) {
+      const inventoryStatus = inventoryStatusById.get(screenId);
+      expect(inventoryStatus).toBeDefined();
+
+      if (trackerStatus === "implemented") {
+        expect(["fixture-backed", "implemented-local"]).toContain(inventoryStatus);
+      }
     }
   });
 });
